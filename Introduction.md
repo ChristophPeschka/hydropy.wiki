@@ -1,0 +1,1 @@
+hydropy is a full-featured, PostGIS-based python application for hydrological survey. It relies on a client-server-architecture, where the Server is a slim wrapper around a location-aware PostgreSQL 9.x database engine.
