@@ -9,7 +9,8 @@ All of the above are Free Open Source Software packages, obtaining and installin
     sudo apt-get install python3 postgresql postgresql-server postgis
     createdb YOURSPATIALDB
     psql -d YOURSPATIALDB -c "CREATE EXTENTION postgis;"
-    psql -d YOURSPATIALDB -c "CREATE EXTENSION spatial_ref_sys;"
+    psql -d YOURSPATIALDB -c "CREATE EXTENSION postgis_topology;"
+    psql -d YOURSPATIALDB -c "CREATE EXTENSION postgis_tiger_geocoder;"  # this last line is optional an only required if you intend to use the tiger-geocoder
 
 You should now have a running database called YOURSPATIALDB, extended with spatial and geographical object-awareness. Test if the above steps were successful by typing:
   
