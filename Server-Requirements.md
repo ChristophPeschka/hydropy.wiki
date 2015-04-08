@@ -4,7 +4,7 @@ hydropy itself is a pure Python3 application, hence platform-independent. Howeve
 - PostgreSQL 9.x (or any later version of PostgreSQL) http://www.postgresql.org/
 - PostGIS 2.x (or any later version of PostGIS) http://postgis.net/
 
-All of the above are Free Open Source Software packages, obtaining and installing them may vary depending on Your OS. As an example, the following Bash commands will do the job on Ubuntu-based distributions:
+All of the above are Free Open Source Software packages, obtaining and installing them may vary depending on Your OS. As an example, the following will do the job on Ubuntu-based distributions:
   
     sudo apt-get install python3 postgresql postgresql-server postgis
     createdb YOURSPATIALDB
